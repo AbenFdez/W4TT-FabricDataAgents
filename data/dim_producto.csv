@@ -1,0 +1,17 @@
+producto_id,producto,gama,denominacion_origen,variedad,tipo_vino,formato,coste_unitario,precio_lista
+101,Val do Miño Albariño,Clásicos,Rías Baixas,Albariño,Blanco,Botella 75 cl,3.4,8.9
+102,Val do Miño Albariño Magnum,Clásicos,Rías Baixas,Albariño,Blanco,Magnum 150 cl,7.6,21.0
+103,Pazo das Ondas Albariño sobre lías,Premium,Rías Baixas,Albariño,Blanco,Botella 75 cl,5.9,15.5
+104,Val do Miño Godello,Clásicos,Valdeorras,Godello,Blanco,Botella 75 cl,3.1,8.2
+105,Treixadura de Ribadavia,Clásicos,Ribeiro,Treixadura,Blanco,Botella 75 cl,2.8,7.4
+106,Ribeiro Tradición,Básicos,Ribeiro,Mezcla blanca,Blanco,Botella 75 cl,1.9,4.9
+201,Val do Miño Mencía Joven,Clásicos,Ribeira Sacra,Mencía,Tinto,Botella 75 cl,3.0,7.9
+202,Ladeiras do Sil Mencía Barrica,Premium,Ribeira Sacra,Mencía,Tinto,Botella 75 cl,6.4,16.9
+203,Ladeiras do Sil Reserva,Alta gama,Ribeira Sacra,Mencía,Tinto,Botella 75 cl,11.5,32.0
+204,Sousón de Autor,Alta gama,Ribeiro,Sousón,Tinto,Botella 75 cl,9.8,27.5
+301,Val do Miño Espumoso Brut,Premium,Rías Baixas,Albariño,Espumoso,Botella 75 cl,5.2,14.0
+302,Rosado de Mencía,Básicos,Ribeira Sacra,Mencía,Rosado,Botella 75 cl,2.4,6.2
+401,Estuche regalo 3 botellas,Premium,Varias,Varias,Estuche,Estuche 3 x 75 cl,14.0,39.0
+402,Bag-in-box Ribeiro 5 l,Básicos,Ribeiro,Mezcla blanca,Blanco,Bag-in-box 5 l,9.5,19.9
+501,Orujo blanco Val do Miño,Destilados,Orujo de Galicia,Albariño,Destilado,Botella 70 cl,4.8,13.5
+502,Licor de hierbas Val do Miño,Destilados,Orujo de Galicia,Varias,Destilado,Botella 70 cl,4.1,11.9

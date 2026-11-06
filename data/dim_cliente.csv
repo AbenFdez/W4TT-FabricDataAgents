@@ -1,0 +1,151 @@
+cliente_id,cliente,segmento,canal,provincia,comunidad,pais,fecha_alta,categoria_riesgo
+1,Parador García,HORECA,Venta directa,Sevilla,Andalucía,España,2022-11-07,A
+2,Gourmet Novo,Tienda especializada,Venta directa,Madrid,Madrid,España,2017-06-04,B
+3,Grupo Castro Distribución,Distribuidor,Venta directa,A Coruña,Galicia,España,2022-11-26,B
+4,Importadora Fernández,Exportación,Exportación,Nueva York,Nueva York,Estados Unidos,2021-08-23,B
+5,Hotel Iglesias & Spa,HORECA,Venta directa,Baleares,Baleares,España,2018-03-30,C
+6,Importadora López,Exportación,Exportación,Lisboa,Lisboa,Portugal,2020-10-10,B
+7,Brais Pérez Rey,Particular,Online,Barcelona,Cataluña,España,2019-11-13,B
+8,Vinoteca Quiroga,HORECA,Distribuidor,Pontevedra,Galicia,España,2022-09-12,B
+9,Méndez Weinhandel GmbH,Exportación,Exportación,Ciudad de México,CDMX,México,2019-07-16,B
+10,Antón Iglesias Méndez,Particular,Online,Madrid,Madrid,España,2023-09-20,B
+11,Castro Wine Imports,Exportación,Exportación,Lisboa,Lisboa,Portugal,2019-03-10,B
+12,Restaurante Casa Pérez,HORECA,Venta directa,Ourense,Galicia,España,2018-11-17,C
+13,Importadora Vázquez,Exportación,Exportación,Ciudad de México,CDMX,México,2017-09-22,B
+14,Uxía Suárez Riveiro,Particular,Online,Madrid,Madrid,España,2019-06-30,B
+15,Restaurante Casa Varela,HORECA,Distribuidor,Ourense,Galicia,España,2017-04-21,B
+16,La Bodega de Blanco,Tienda especializada,Distribuidor,Pontevedra,Galicia,España,2018-07-23,B
+17,Méndez Weinhandel GmbH,Exportación,Exportación,Nueva York,Nueva York,Estados Unidos,2017-09-30,C
+18,Vinos y Licores Taboada,Distribuidor,Venta directa,Ourense,Galicia,España,2022-11-25,B
+19,Importadora Riveiro,Exportación,Exportación,Ciudad de México,CDMX,México,2018-12-03,A
+20,Luis Otero Álvarez,Particular,Online,Pontevedra,Galicia,España,2018-05-31,B
+21,Marisquería García,HORECA,Distribuidor,Asturias,Asturias,España,2023-11-05,A
+22,Restaurante Casa Fernández,HORECA,Venta directa,Madrid,Madrid,España,2021-10-09,A
+23,Enoteca García,Tienda especializada,Venta directa,Barcelona,Cataluña,España,2019-12-30,A
+24,Taberna Fernández,HORECA,Venta directa,Madrid,Madrid,España,2022-06-28,B
+25,Vinoteca Castro,HORECA,Venta directa,A Coruña,Galicia,España,2018-05-05,B
+26,Marisquería López,HORECA,Venta directa,Lugo,Galicia,España,2017-06-06,B
+27,Vinoteca Méndez,HORECA,Venta directa,Bizkaia,País Vasco,España,2019-10-14,A
+28,Hotel García & Spa,HORECA,Venta directa,A Coruña,Galicia,España,2023-09-18,A
+29,Taberna Méndez,HORECA,Distribuidor,Barcelona,Cataluña,España,2022-08-22,B
+30,La Bodega de Quiroga,Tienda especializada,Distribuidor,Bizkaia,País Vasco,España,2021-09-06,B
+31,Parador Seoane,HORECA,Venta directa,Madrid,Madrid,España,2017-11-12,B
+32,Restaurante Casa Rodríguez,HORECA,Venta directa,Valencia,C. Valenciana,España,2023-06-18,B
+33,Lorenzo Weinhandel GmbH,Exportación,Exportación,Londres,Inglaterra,Reino Unido,2023-10-10,A
+34,La Bodega de Álvarez,Tienda especializada,Distribuidor,Bizkaia,País Vasco,España,2021-12-01,B
+35,Restaurante Casa Iglesias,HORECA,Distribuidor,Pontevedra,Galicia,España,2021-11-26,B
+36,Taberna Gómez,HORECA,Distribuidor,Pontevedra,Galicia,España,2022-01-07,B
+37,Vinoteca Méndez,HORECA,Venta directa,A Coruña,Galicia,España,2022-12-10,A
+38,Vinos y Licores Castro,Distribuidor,Venta directa,A Coruña,Galicia,España,2020-04-18,B
+39,Dopico Wine Imports,Exportación,Exportación,Londres,Inglaterra,Reino Unido,2020-01-21,A
+40,La Bodega de Lamas,Tienda especializada,Distribuidor,Madrid,Madrid,España,2020-11-09,B
+41,Enoteca Paz,Tienda especializada,Distribuidor,Lugo,Galicia,España,2017-10-08,A
+42,García Weinhandel GmbH,Exportación,Exportación,Lisboa,Lisboa,Portugal,2022-01-30,A
+43,Suárez Bebidas S.L.,Distribuidor,Venta directa,Pontevedra,Galicia,España,2022-10-23,B
+44,Hotel Souto & Spa,HORECA,Venta directa,Bizkaia,País Vasco,España,2022-03-11,B
+45,Grupo Iglesias Distribución,Distribuidor,Venta directa,Pontevedra,Galicia,España,2019-05-10,A
+46,Distribuciones Rodríguez,Distribuidor,Venta directa,A Coruña,Galicia,España,2022-12-13,C
+47,Enoteca Dopico,Tienda especializada,Distribuidor,Valencia,C. Valenciana,España,2018-11-21,B
+48,Supermercados Álvarez,Gran superficie,Venta directa,Madrid,Madrid,España,2020-06-16,B
+49,Vinoteca Varela,Tienda especializada,Venta directa,Pontevedra,Galicia,España,2018-05-19,C
+50,Hotel Taboada & Spa,HORECA,Distribuidor,Ourense,Galicia,España,2019-02-08,A
+51,Hipermercados Rey,Gran superficie,Venta directa,Ourense,Galicia,España,2020-09-02,B
+52,Enoteca Souto,Tienda especializada,Distribuidor,A Coruña,Galicia,España,2023-05-17,C
+53,Distribuciones García,Distribuidor,Venta directa,A Coruña,Galicia,España,2022-08-05,B
+54,Enoteca Lamas,Tienda especializada,Distribuidor,Baleares,Baleares,España,2017-07-08,A
+55,Taberna Lamas,HORECA,Venta directa,Pontevedra,Galicia,España,2022-08-07,A
+56,Vinos y Licores Dopico,Distribuidor,Venta directa,Barcelona,Cataluña,España,2021-02-21,A
+57,Vinos y Licores Castro,Distribuidor,Venta directa,Ourense,Galicia,España,2019-04-26,B
+58,Distribuciones Souto,Distribuidor,Venta directa,Madrid,Madrid,España,2021-12-28,B
+59,Rodríguez Retail,Gran superficie,Venta directa,Sevilla,Andalucía,España,2021-01-10,B
+60,Vinoteca Álvarez,Tienda especializada,Venta directa,Barcelona,Cataluña,España,2023-11-16,C
+61,Parador Castro,HORECA,Distribuidor,Baleares,Baleares,España,2022-04-24,C
+62,Iago Novo Blanco,Particular,Online,Barcelona,Cataluña,España,2020-11-28,B
+63,Parador Lorenzo,HORECA,Distribuidor,Pontevedra,Galicia,España,2018-09-08,C
+64,Taberna Noya,HORECA,Distribuidor,A Coruña,Galicia,España,2023-12-11,B
+65,Lucía Costas Blanco,Particular,Online,Madrid,Madrid,España,2022-01-25,A
+66,Marisquería Rey,HORECA,Venta directa,Barcelona,Cataluña,España,2022-11-15,A
+67,Vinoteca Dopico,HORECA,Distribuidor,Asturias,Asturias,España,2023-07-03,B
+68,La Bodega de Barreiro,Tienda especializada,Venta directa,Baleares,Baleares,España,2022-10-29,A
+69,Importadora Pérez,Exportación,Exportación,Berlín,Berlín,Alemania,2020-07-09,A
+70,La Bodega de Caamaño,Tienda especializada,Venta directa,Bizkaia,País Vasco,España,2020-09-09,B
+71,Marisquería Rey,HORECA,Venta directa,Baleares,Baleares,España,2023-11-24,B
+72,Vinoteca Álvarez,HORECA,Distribuidor,Pontevedra,Galicia,España,2018-03-19,A
+73,Restaurante Casa Gómez,HORECA,Venta directa,A Coruña,Galicia,España,2018-03-24,C
+74,Supermercados Novo,Gran superficie,Venta directa,Barcelona,Cataluña,España,2023-04-16,B
+75,Vinoteca Rey,HORECA,Distribuidor,A Coruña,Galicia,España,2022-10-23,B
+76,Distribuciones Vázquez,Distribuidor,Venta directa,Bizkaia,País Vasco,España,2019-09-23,B
+77,Taberna Seoane,HORECA,Venta directa,A Coruña,Galicia,España,2022-08-24,B
+78,Taberna Méndez,HORECA,Venta directa,Pontevedra,Galicia,España,2020-02-18,A
+79,López Weinhandel GmbH,Exportación,Exportación,Lisboa,Lisboa,Portugal,2020-07-02,B
+80,Supermercados Paz,Gran superficie,Venta directa,Lugo,Galicia,España,2018-04-29,B
+81,Parador Souto,HORECA,Venta directa,Asturias,Asturias,España,2019-06-26,B
+82,Parador Gómez,HORECA,Venta directa,Pontevedra,Galicia,España,2020-01-28,B
+83,Costas Fine Wines Ltd.,Exportación,Exportación,Nueva York,Nueva York,Estados Unidos,2022-04-09,B
+84,Gourmet Caamaño,Tienda especializada,Distribuidor,Barcelona,Cataluña,España,2022-09-06,B
+85,Marta Iglesias Dopico,Particular,Online,Pontevedra,Galicia,España,2021-05-17,B
+86,Enoteca Pérez,Tienda especializada,Distribuidor,A Coruña,Galicia,España,2019-07-03,B
+87,Gourmet Fernández,Tienda especializada,Distribuidor,Pontevedra,Galicia,España,2018-06-15,C
+88,La Bodega de Lorenzo,Tienda especializada,Distribuidor,Asturias,Asturias,España,2020-04-18,A
+89,Hotel Taboada & Spa,HORECA,Distribuidor,Lugo,Galicia,España,2021-03-05,A
+90,Gourmet Souto,Tienda especializada,Venta directa,Madrid,Madrid,España,2018-08-02,B
+91,Distribuciones Fernández,Distribuidor,Venta directa,Lugo,Galicia,España,2020-12-27,B
+92,Importadora Fernández,Exportación,Exportación,Nueva York,Nueva York,Estados Unidos,2019-11-10,A
+93,Hipermercados Dopico,Gran superficie,Venta directa,Madrid,Madrid,España,2022-12-06,A
+94,Xosé Souto Seoane,Particular,Tienda bodega,Sevilla,Andalucía,España,2020-07-13,A
+95,Vinoteca Noya,HORECA,Distribuidor,Madrid,Madrid,España,2022-10-16,A
+96,Uxía Iglesias Caamaño,Particular,Online,A Coruña,Galicia,España,2021-05-29,B
+97,Supermercados Suárez,Gran superficie,Venta directa,Pontevedra,Galicia,España,2017-03-14,B
+98,Hotel Iglesias & Spa,HORECA,Distribuidor,Pontevedra,Galicia,España,2018-07-04,A
+99,Taberna Fernández,HORECA,Distribuidor,Pontevedra,Galicia,España,2020-12-07,B
+100,Costas Fine Wines Ltd.,Exportación,Exportación,Berlín,Berlín,Alemania,2017-06-24,A
+101,Parador Costas,HORECA,Venta directa,A Coruña,Galicia,España,2018-04-18,C
+102,Dopico Weinhandel GmbH,Exportación,Exportación,Berlín,Berlín,Alemania,2022-12-26,B
+103,Enoteca Méndez,Tienda especializada,Distribuidor,Pontevedra,Galicia,España,2023-02-16,B
+104,Lorenzo Weinhandel GmbH,Exportación,Exportación,Berlín,Berlín,Alemania,2022-10-23,B
+105,Vinos y Licores Varela,Distribuidor,Venta directa,Ourense,Galicia,España,2018-04-22,B
+106,Enoteca Pérez,Tienda especializada,Venta directa,Bizkaia,País Vasco,España,2018-07-10,A
+107,Supermercados Dopico,Gran superficie,Venta directa,Asturias,Asturias,España,2019-08-10,B
+108,Seoane Fine Wines Ltd.,Exportación,Exportación,Londres,Inglaterra,Reino Unido,2017-03-13,B
+109,Marta Riveiro Blanco,Particular,Tienda bodega,Barcelona,Cataluña,España,2017-07-30,A
+110,Supermercados Blanco,Gran superficie,Venta directa,A Coruña,Galicia,España,2021-12-29,A
+111,Marta Iglesias Quiroga,Particular,Online,Barcelona,Cataluña,España,2023-05-27,A
+112,Vinos y Licores Suárez,Distribuidor,Venta directa,Madrid,Madrid,España,2017-11-17,A
+113,Vinoteca Rey,HORECA,Distribuidor,Pontevedra,Galicia,España,2019-06-10,A
+114,Restaurante Casa Novo,HORECA,Distribuidor,Barcelona,Cataluña,España,2023-05-08,A
+115,Enoteca Lamas,Tienda especializada,Distribuidor,Barcelona,Cataluña,España,2023-09-08,A
+116,Taberna Méndez,HORECA,Venta directa,Bizkaia,País Vasco,España,2021-10-07,A
+117,Marisquería Castro,HORECA,Distribuidor,Sevilla,Andalucía,España,2017-12-29,B
+118,Parador Caamaño,HORECA,Distribuidor,Asturias,Asturias,España,2020-07-16,C
+119,Vinoteca Caamaño,HORECA,Distribuidor,Sevilla,Andalucía,España,2021-08-20,C
+120,Varela Bebidas S.L.,Distribuidor,Venta directa,A Coruña,Galicia,España,2022-09-17,A
+121,Gourmet Varela,Tienda especializada,Distribuidor,Lugo,Galicia,España,2022-05-18,C
+122,Carmen Novo Caamaño,Particular,Online,Bizkaia,País Vasco,España,2023-11-23,B
+123,Hotel Méndez & Spa,HORECA,Distribuidor,Ourense,Galicia,España,2022-06-15,A
+124,Grupo Blanco Distribución,Distribuidor,Venta directa,Ourense,Galicia,España,2018-11-21,B
+125,Enoteca Seoane,Tienda especializada,Venta directa,A Coruña,Galicia,España,2023-02-13,B
+126,Vinoteca Quiroga,HORECA,Venta directa,Bizkaia,País Vasco,España,2022-11-25,B
+127,Distribuciones Rey,Distribuidor,Venta directa,Madrid,Madrid,España,2018-01-31,B
+128,Vinos y Licores Noya,Distribuidor,Venta directa,Bizkaia,País Vasco,España,2018-08-20,B
+129,Distribuciones Fernández,Distribuidor,Venta directa,Pontevedra,Galicia,España,2022-10-28,B
+130,Distribuciones López,Distribuidor,Venta directa,Asturias,Asturias,España,2023-06-26,C
+131,López Wine Imports,Exportación,Exportación,Ciudad de México,CDMX,México,2020-03-31,C
+132,Hotel Pérez & Spa,HORECA,Venta directa,Pontevedra,Galicia,España,2018-09-30,C
+133,Hotel Castro & Spa,HORECA,Distribuidor,Pontevedra,Galicia,España,2018-07-09,A
+134,Restaurante Casa Seoane,HORECA,Distribuidor,Lugo,Galicia,España,2017-05-19,B
+135,La Bodega de Vázquez,Tienda especializada,Distribuidor,Pontevedra,Galicia,España,2023-08-15,B
+136,Quiroga Fine Wines Ltd.,Exportación,Exportación,Berlín,Berlín,Alemania,2018-02-26,B
+137,Iglesias Wine Imports,Exportación,Exportación,Ciudad de México,CDMX,México,2020-01-15,B
+138,Vinoteca Lorenzo,Tienda especializada,Distribuidor,Sevilla,Andalucía,España,2021-07-27,B
+139,Vinoteca López,Tienda especializada,Venta directa,Pontevedra,Galicia,España,2019-05-04,B
+140,Marisquería Fernández,HORECA,Distribuidor,A Coruña,Galicia,España,2019-10-22,A
+141,Iglesias Bebidas S.L.,Distribuidor,Venta directa,Valencia,C. Valenciana,España,2017-09-11,A
+142,Hotel Novo & Spa,HORECA,Venta directa,Madrid,Madrid,España,2018-10-07,B
+143,Xosé Álvarez Álvarez,Particular,Tienda bodega,Sevilla,Andalucía,España,2018-08-08,A
+144,Grupo Rey Distribución,Distribuidor,Venta directa,Madrid,Madrid,España,2021-09-15,A
+145,Enoteca Rey,Tienda especializada,Distribuidor,A Coruña,Galicia,España,2017-11-15,A
+146,La Bodega de Dopico,Tienda especializada,Distribuidor,Madrid,Madrid,España,2023-05-28,B
+147,Restaurante Casa Lamas,HORECA,Distribuidor,Pontevedra,Galicia,España,2023-11-01,B
+148,La Bodega de Barreiro,Tienda especializada,Distribuidor,Pontevedra,Galicia,España,2022-02-26,B
+149,Enoteca Varela,Tienda especializada,Venta directa,Pontevedra,Galicia,España,2022-02-09,B
+150,López Bebidas S.L.,Distribuidor,Venta directa,A Coruña,Galicia,España,2017-08-24,B

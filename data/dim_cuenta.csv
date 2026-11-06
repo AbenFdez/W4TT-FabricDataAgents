@@ -1,0 +1,21 @@
+cuenta,nombre_cuenta,grupo,linea_pyg,signo
+700,Ventas de vino y destilados,Ingresos,1. Importe neto de la cifra de negocios,1
+705,Prestaciones de servicios (enoturismo y catas),Ingresos,1. Importe neto de la cifra de negocios,1
+708,Devoluciones de ventas,Ingresos,1. Importe neto de la cifra de negocios,-1
+600,Compras de uva a viticultores,Aprovisionamientos,4. Aprovisionamientos,-1
+601,"Compras de botellas, corchos y etiquetas",Aprovisionamientos,4. Aprovisionamientos,-1
+602,Compras de barricas y productos enológicos,Aprovisionamientos,4. Aprovisionamientos,-1
+610,Variación de existencias,Aprovisionamientos,4. Aprovisionamientos,1
+640,Sueldos y salarios,Gastos de personal,6. Gastos de personal,-1
+642,Seguridad Social a cargo de la empresa,Gastos de personal,6. Gastos de personal,-1
+621,Arrendamientos,Otros gastos de explotación,7. Otros gastos de explotación,-1
+622,Reparaciones y conservación,Otros gastos de explotación,7. Otros gastos de explotación,-1
+624,Transportes,Otros gastos de explotación,7. Otros gastos de explotación,-1
+625,Primas de seguros,Otros gastos de explotación,7. Otros gastos de explotación,-1
+627,"Publicidad, ferias y promoción",Otros gastos de explotación,7. Otros gastos de explotación,-1
+628,"Suministros (energía, agua)",Otros gastos de explotación,7. Otros gastos de explotación,-1
+629,"Otros servicios (consejos reguladores, laboratorio)",Otros gastos de explotación,7. Otros gastos de explotación,-1
+681,Amortización del inmovilizado material,Amortizaciones,8. Amortización del inmovilizado,-1
+662,Intereses de deudas,Resultado financiero,13. Gastos financieros,-1
+769,Otros ingresos financieros,Resultado financiero,12. Ingresos financieros,1
+630,Impuesto sobre beneficios,Impuestos,17. Impuesto sobre beneficios,-1

@@ -104,6 +104,22 @@ python scripts/generate_data.py --rows 20000
 
 Semilla fija: siempre se obtiene el mismo dataset. No requiere dependencias externas (solo la librería estándar de Python).
 
+## 📚 Aprende más en Microsoft Learn
+
+Para profundizar en lo que se ve en el laboratorio:
+
+| Tema | Recurso |
+| --- | --- |
+| Agentes de datos | [Qué es un agente de datos de Fabric](https://learn.microsoft.com/fabric/data-science/concept-data-agent?wt.mc_id=studentamb_637257) |
+| Agentes de datos | [Cómo crear un agente de datos](https://learn.microsoft.com/fabric/data-science/how-to-create-data-agent?wt.mc_id=studentamb_637257) |
+| Agentes de datos | [Módulo: implementar agentes de datos de Fabric](https://learn.microsoft.com/training/modules/implement-fabric-data-agents?wt.mc_id=studentamb_637257) |
+| Lakehouse | [Qué es un lakehouse en Fabric](https://learn.microsoft.com/fabric/data-engineering/lakehouse-overview?wt.mc_id=studentamb_637257) |
+| DAX | [Ruta: usar DAX en modelos semánticos](https://learn.microsoft.com/training/paths/dax-power-bi?wt.mc_id=studentamb_637257) |
+| Power BI | [Ruta: modelar datos con Power BI](https://learn.microsoft.com/training/paths/model-power-bi?wt.mc_id=studentamb_637257) |
+| Fabric | [Ruta: introducción a Microsoft Fabric](https://learn.microsoft.com/training/paths/get-started-fabric?wt.mc_id=studentamb_637257) |
+
+<sub>Enlaces compartidos como Microsoft Learn Student Ambassador.</sub>
+
 ## Licencia
 
 Datos sintéticos y material bajo licencia MIT. Úsalo, adáptalo y compártelo citando la charla.
